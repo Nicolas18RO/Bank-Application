@@ -1,5 +1,5 @@
 import 'package:bank_application/Components/Widgets/my_text.dart';
-import 'package:bank_application/Modules/Home%20Module/home_screen.dart';
+import 'package:bank_application/Modules/Home%20Module/Views/home_screen.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 
